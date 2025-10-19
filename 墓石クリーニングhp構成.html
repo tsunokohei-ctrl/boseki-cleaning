@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>湘南勤倹　墓石クリーニングサービス</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6e/Granite_texture_2.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-color: rgba(255, 255, 255, 0.9);
+      color: #000;
+    }
+    header, footer {
+      text-align: center;
+      padding: 1em 0;
+      background: #f3f3f3;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #333;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    section {
+      margin-bottom: 40px;
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 15px;
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    .button {
+      display: inline-block;
+      background: #28a745;
+      color: #fff;
+      padding: 10px 15px;
+      text-decoration: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .success-message {
+      display: none;
+      margin-top: 20px;
+      padding: 15px;
+      border: 1px solid #28a745;
+      background-color: #e6ffe6;
+      color: #006600;
+      border-radius: 5px;
+    }
+    .search-container {
+      margin: 20px 0;
+    }
+    .search-input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .suggestions {
+      margin-bottom: 20px;
+    }
+    .suggestion-btn {
+      display: inline-block;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      padding: 6px 12px;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>湘南勤倹　墓石クリーニングサービス</h1>
+  <nav>
+    <a href="#about">ごあいさつ</a>
+    <a href="#services">サービス</a>
+    <a href="#flow">ご利用の流れ</a>
+    <a href="#faq">よくある質問</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+</header>
+
+<!-- サイト内検索 -->
+<div class="search-container">
+  <div class="suggestions">
+    <button class="suggestion-btn" onclick="setSearch('湘南')">湘南</button>
+    <button class="suggestion-btn" onclick="setSearch('墓石清掃')">墓石清掃</button>
+    <button class="suggestion-btn" onclick="setSearch('墓石クリーニング')">墓石クリーニング</button>
+  </div>
+  <input type="text" id="searchInput" class="search-input" placeholder="サイト内検索... (キーワードを入力)" oninput="filterSections()">
+</div>
+
+<section id="about" class="searchable">
+  <h2>ごあいさつ</h2>
+  <p>
+    はじめまして。「湘南勤倹　墓石クリーニングサービス」と申します。<br>
+    「お墓をきれいにしたいけれど、時間も体力もなくて難しい…」そんなご家族の声に応えたいという思いからこの仕事を始めました。<br>
+    皆さまの想いも一緒に、お墓に届ける気持ちで活動しています。どうぞ安心してお任せください。
+  </p>
+  <p><strong>対応エリア：</strong> 湘南エリア（藤沢市・茅ヶ崎市・平塚市・鎌倉市・逗子市 ほか）</p>
+</section>
+
+<section id="services" class="searchable">
+  <h2>サービス内容と料金</h2>
+  <table>
+    <tr><th>サービス名</th><th>内容</th><th>料金（税別）</th></tr>
+    <tr><td>クリーニング</td><td>墓石洗浄＋除草＋お花の献花（季節のお花）（作業時間　約120分）</td><td>¥30,000円</td></tr>
+    <tr><td>写真付き報告</td><td>作業前後の写真報告</td><td>無料</td></tr>
+  </table>
+  <p style="font-size:0.9em;color:#555;">※お問い合わせ内容によって金額が変動する場合があります。</p>
+</section>
+
+<section id="flow" class="searchable">
+  <h2>ご利用の流れ</h2>
+  <ol>
+    <li>ご依頼（電話・Lメール）</li>
+    <li>日程調整</li>
+    <li>作業実施（立ち会い不要）</li>
+    <li>写真報告・完了連絡</li>
+    <li>お支払い（銀行振込）</li>
+  </ol>
+</section>
+
+<section id="faq" class="searchable">
+  <h2>よくある質問</h2>
+  <p><strong>Q1:</strong> 遠方に住んでいますが依頼可能？<br>→ はい、作業前後の写真報告でご確認いただけます。</p>
+  <p><strong>Q2:</strong> お墓の場所がわかりません。<br>→ 墓地名や区画番号などをご連絡いただければ対応可能です。</p>
+  <p><strong>Q3:</strong> 作業に立ち会う必要はありますか？<br>→ 原則不要です。ご希望があれば立ち会いも可能です。</p>
+</section>
+
+<section id="contact" class="searchable">
+  <h2>お問い合わせ</h2>
+  <p>ご依頼・ご相談は以下からお気軽にどうぞ。</p>
+  <p><strong>電　話：</strong> 090-6710-4883<br>
+     <strong>メール：</strong> tunokouhei@icloud.com<br>
+
+
+  <form id="contactForm" action="mailto:tunokouhei@icloud.com" method="post" enctype="text/plain" style="margin-top: 20px;">
+    <label for="name">お名前：</label><br>
+    <input type="text" id="name" name="name" placeholder="山田 太郎" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+    <label for="kana">ふりがな：</label><br>
+    <input type="text" id="kana" name="kana" placeholder="やまだ たろう" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+    <label for="phone">電話番号：</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="090-1234-5678" pattern="[0-9\-]+" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+    <label for="email">メールアドレス：</label><br>
+    <input type="email" id="email" name="email" placeholder="example@example.com" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+    <label for="message">お問い合わせ内容：</label><br>
+    <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 8px; margin-bottom: 10px;"></textarea><br>
+
+    <button type="submit" class="button">送信する</button>
+  </form>
+  <div id="success" class="success-message">送信が完了しました。ありがとうございます。</div>
+</section>
+
+<footer>
+  <p>&copy; 2025 湘南勤倹　墓石クリーニングサービス</p>
+</footer>
+
+<script>
+  function setSearch(term) {
+    const input = document.getElementById('searchInput');
+    input.value = term;
+    filterSections();
+  }
+  function filterSections() {
+    const input = document.getElementById('searchInput').value.toLowerCase();
+    document.querySelectorAll('.searchable').forEach(section => {
+      const text = section.textContent.toLowerCase();
+      section.style.display = text.includes(input) ? '' : 'none';
+    });
+  }
+
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('success').style.display = 'block';
+  });
+</script>
+
+</body>
+</html>
